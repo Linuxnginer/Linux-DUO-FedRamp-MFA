@@ -1,4 +1,4 @@
-# Linux – Duo Federal FedRamp SSH MFA
+# Linux – Duo Federal FedRamp SSH MFA Set Up
 
 ## Overview
 
