@@ -6,6 +6,8 @@ This repository documents the installation and configuration of **Cisco Duo Mul
 
 The project uses **Ubuntu Linux as the reference distribution** for installation, configuration, and implementation examples.
 
+<img width="1708" height="1212" alt="image" src="https://github.com/user-attachments/assets/264dd57e-735d-466c-9ecb-8b7aba6b4df1" />
+
 Although the commands in this repository are written for Ubuntu, the underlying implementation concepts apply to most Linux distributions, including:
 
 - Ubuntu
@@ -15,7 +17,6 @@ Although the commands in this repository are written for Ubuntu, the underlying 
 - Red Hat Enterprise Linux (RHEL)
     
 - Rocky Linux
-<img width="1708" height="1212" alt="image" src="https://github.com/user-attachments/assets/80328268-627d-470d-98d1-5bf7993384c4" />
 
 
 ### Why Ubuntu?
