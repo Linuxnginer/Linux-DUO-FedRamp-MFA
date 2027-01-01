@@ -15,7 +15,8 @@ Although the commands in this repository are written for Ubuntu, the underlying 
 - Red Hat Enterprise Linux (RHEL)
     
 - Rocky Linux
-    
+<img width="1708" height="1212" alt="image" src="https://github.com/user-attachments/assets/80328268-627d-470d-98d1-5bf7993384c4" />
+
 
 ### Why Ubuntu?
 
