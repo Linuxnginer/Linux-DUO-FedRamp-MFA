@@ -2,9 +2,13 @@
 
 ## Overview
 
-This repository documents the installation and configuration of **Cisco Duo Unix,For Multi-Factor Authentication (MFA)** on Linux systems using PAM (Pluggable Authentication Modules). Pratically for Linux Sysmtems in regulated invoronmamtes. 
+This repository documents the installation and configuration of Cisco Duo Unix for multi-factor authentication (MFA) on Linux systems using Pluggable Authentication Modules (PAM). It is intended particularly for Linux systems in regulated environments.
 
-The project uses **Ubuntu Linux as the reference distribution** for installation, configuration, and implementation examples.
+The project uses Ubuntu Linux as the reference distribution for all installation, configuration, and implementation examples.
+
+### Why Ubuntu?
+
+Ubuntu provides Pro version with the Ubuntu Security Guide (USG) and FIPS‑certified crypto modules is the recommended path to meet DISA STIG, CMMC II and FIPS 140/140‑3 requirements in regulated environments
 
 <img width="1708" height="1212" alt="image" src="https://github.com/user-attachments/assets/264dd57e-735d-466c-9ecb-8b7aba6b4df1" />
 
@@ -19,9 +23,7 @@ Although the commands in this repository are written for Ubuntu, the underlying 
 - Rocky Linux
 
 
-### Why Ubuntu?
 
-Ubuntu provides Pro version with the Ubuntu Security Guide (USG) and FIPS‑certified crypto modules is the recommended path to meet DISA STIG, CMMC II and FIPS 140/140‑3 requirements in regulated environments
 
 The goal is not to create a separate implementation for every Linux distribution. Instead, this project demonstrates the core Linux authentication concepts using Ubuntu as the starting point.
 
